@@ -132,9 +132,7 @@ Passionate about AI/ML and Data Structures, I enjoy solving problems and buildin
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Rishuanand-tech
-/Rishuanand-tech
-/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Rishuanand-tech/Rishuanand-tech/output/github-contribution-grid-snake-dark.svg" />
 </div>
 
 <div align="center">
