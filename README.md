@@ -62,7 +62,8 @@ Passionate about AI/ML and Data Structures, I enjoy solving problems and buildin
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rishuanand-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00bfff&icon_color=00bfff&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ritesh-delta&theme=tokyonight&hide_border=true&background=0d1117&ring=00bfff&fire=00bfff&currStreakLabel=00bfff" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rishuanand-tech
+&theme=tokyonight&hide_border=true&background=0d1117&ring=00bfff&fire=00bfff&currStreakLabel=00bfff" />
 </div>
 
 ---
